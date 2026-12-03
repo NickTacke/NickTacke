@@ -6,10 +6,10 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-1.6k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="1613 npm downloads a month">
+  <img src="https://img.shields.io/badge/npm%20downloads-1.6k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="1610 npm downloads a month">
   <img src="https://img.shields.io/badge/stars-32-e3b341?logo=github&logoColor=white" alt="32 stars">
-  <img src="https://img.shields.io/badge/commits-2k-2ea043?logo=git&logoColor=white" alt="2002 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-482-8957e5?logo=github&logoColor=white" alt="482 pull requests">
+  <img src="https://img.shields.io/badge/commits-2k-2ea043?logo=git&logoColor=white" alt="2004 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-484-8957e5?logo=github&logoColor=white" alt="484 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
+- [brawltome#594](https://github.com/NickTacke/brawltome/pull/594) docs(operations): add deploy and new-legend runbooks <sub>2 Dec</sub>
+- [brawltome#593](https://github.com/NickTacke/brawltome/pull/593) feat(site): serve a sitemap and a page description <sub>2 Dec</sub>
 - [brawltome#590](https://github.com/NickTacke/brawltome/pull/590) feat(replays): predraw jobs, a set index per patch, matches drawn from sets <sub>24 Nov</sub>
 - [brawltome#589](https://github.com/NickTacke/brawltome/pull/589) fix(replay-player): pick a look by index and weapon, keep a set's row <sub>24 Nov</sub>
 - [brawltome#583](https://github.com/NickTacke/brawltome/pull/583) perf(site): cut the replay's work outside the canvas draw <sub>24 Nov</sub>
-- [brawltome#581](https://github.com/NickTacke/brawltome/pull/581) fix(replay-player): ease the camera between frames by their time <sub>24 Nov</sub>
-- [brawltome#588](https://github.com/NickTacke/brawltome/pull/588) feat(replay-player): compose weighted sheets in a WebGL2 shader <sub>24 Nov</sub>
 <!-- activity:end -->
