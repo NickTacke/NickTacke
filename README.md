@@ -6,7 +6,7 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-1.6k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="1610 npm downloads a month">
+  <img src="https://img.shields.io/badge/npm%20downloads-1.8k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="1788 npm downloads a month">
   <img src="https://img.shields.io/badge/stars-32-e3b341?logo=github&logoColor=white" alt="32 stars">
   <img src="https://img.shields.io/badge/commits-2k-2ea043?logo=git&logoColor=white" alt="2004 commits">
   <img src="https://img.shields.io/badge/pull%20requests-484-8957e5?logo=github&logoColor=white" alt="484 pull requests">
