@@ -6,10 +6,10 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-1.8k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="1840 npm downloads a month">
+  <img src="https://img.shields.io/badge/npm%20downloads-2.1k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="2124 npm downloads a month">
   <img src="https://img.shields.io/badge/stars-32-e3b341?logo=github&logoColor=white" alt="32 stars">
-  <img src="https://img.shields.io/badge/commits-2k-2ea043?logo=git&logoColor=white" alt="2004 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-484-8957e5?logo=github&logoColor=white" alt="484 pull requests">
+  <img src="https://img.shields.io/badge/commits-2.1k-2ea043?logo=git&logoColor=white" alt="2051 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-489-8957e5?logo=github&logoColor=white" alt="489 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
-- [brawltome#594](https://github.com/NickTacke/brawltome/pull/594) docs(operations): add deploy and new-legend runbooks <sub>2 Dec</sub>
-- [brawltome#593](https://github.com/NickTacke/brawltome/pull/593) feat(site): serve a sitemap and a page description <sub>2 Dec</sub>
-- [brawltome#590](https://github.com/NickTacke/brawltome/pull/590) feat(replays): predraw jobs, a set index per patch, matches drawn from sets <sub>24 Nov</sub>
-- [brawltome#589](https://github.com/NickTacke/brawltome/pull/589) fix(replay-player): pick a look by index and weapon, keep a set's row <sub>24 Nov</sub>
-- [brawltome#583](https://github.com/NickTacke/brawltome/pull/583) perf(site): cut the replay's work outside the canvas draw <sub>24 Nov</sub>
+- [flashbench#4](https://github.com/NickTacke/flashbench/pull/4) Test Arduino Uno, Nano and Mega boards <sub>7 Dec</sub>
+- [flashbench#5](https://github.com/NickTacke/flashbench/pull/5) Release 0.1.1 <sub>7 Dec</sub>
+- [flashbench#3](https://github.com/NickTacke/flashbench/pull/3) Hello world for Arduino boards <sub>7 Dec</sub>
+- [flashbench#2](https://github.com/NickTacke/flashbench/pull/2) Say why a silent board failed, and pin the Python packages <sub>7 Dec</sub>
+- [flashbench#1](https://github.com/NickTacke/flashbench/pull/1) Run on Bun and ship as one file per platform <sub>7 Dec</sub>
 <!-- activity:end -->
