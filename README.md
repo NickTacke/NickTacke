@@ -6,10 +6,10 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-5k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="5005 npm downloads a month">
+  <img src="https://img.shields.io/badge/npm%20downloads-5k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4999 npm downloads a month">
   <img src="https://img.shields.io/badge/stars-33-e3b341?logo=github&logoColor=white" alt="33 stars">
-  <img src="https://img.shields.io/badge/commits-2.1k-2ea043?logo=git&logoColor=white" alt="2062 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-498-8957e5?logo=github&logoColor=white" alt="498 pull requests">
+  <img src="https://img.shields.io/badge/commits-2.1k-2ea043?logo=git&logoColor=white" alt="2136 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-567-8957e5?logo=github&logoColor=white" alt="567 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
-- [flashbench#7](https://github.com/NickTacke/flashbench/pull/7) chore: release 0.3.0 <sub>7 Dec</sub>
-- [flashbench#6](https://github.com/NickTacke/flashbench/pull/6) feat: support the arduino uno r4 minima <sub>7 Dec</sub>
-- [flashbench#4](https://github.com/NickTacke/flashbench/pull/4) Test Arduino Uno, Nano and Mega boards <sub>7 Dec</sub>
-- [flashbench#5](https://github.com/NickTacke/flashbench/pull/5) Release 0.1.1 <sub>7 Dec</sub>
-- [flashbench#3](https://github.com/NickTacke/flashbench/pull/3) Hello world for Arduino boards <sub>7 Dec</sub>
+- [brawltome#681](https://github.com/NickTacke/brawltome/pull/681) refactor(clan): move the refresh request flow in <sub>21 Dec</sub>
+- [brawltome#683](https://github.com/NickTacke/brawltome/pull/683) fix(queue): leave live reservations to their request <sub>21 Dec</sub>
+- [brawltome#680](https://github.com/NickTacke/brawltome/pull/680) fix(player): activate a charged refresh only once its reservation expired <sub>21 Dec</sub>
+- [brawltome#676](https://github.com/NickTacke/brawltome/pull/676) feat(replay-api): serve motion and hitboxes in the timeline <sub>21 Dec</sub>
+- [brawltome#677](https://github.com/NickTacke/brawltome/pull/677) refactor(player): move the refresh request flow in <sub>21 Dec</sub>
 <!-- activity:end -->
