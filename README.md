@@ -8,8 +8,8 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 <p>
   <img src="https://img.shields.io/badge/npm%20downloads-5k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4999 npm downloads a month">
   <img src="https://img.shields.io/badge/stars-33-e3b341?logo=github&logoColor=white" alt="33 stars">
-  <img src="https://img.shields.io/badge/commits-2.1k-2ea043?logo=git&logoColor=white" alt="2136 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-567-8957e5?logo=github&logoColor=white" alt="567 pull requests">
+  <img src="https://img.shields.io/badge/commits-2.3k-2ea043?logo=git&logoColor=white" alt="2290 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-722-8957e5?logo=github&logoColor=white" alt="722 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
-- [brawltome#681](https://github.com/NickTacke/brawltome/pull/681) refactor(clan): move the refresh request flow in <sub>21 Dec</sub>
-- [brawltome#683](https://github.com/NickTacke/brawltome/pull/683) fix(queue): leave live reservations to their request <sub>21 Dec</sub>
-- [brawltome#680](https://github.com/NickTacke/brawltome/pull/680) fix(player): activate a charged refresh only once its reservation expired <sub>21 Dec</sub>
-- [brawltome#676](https://github.com/NickTacke/brawltome/pull/676) feat(replay-api): serve motion and hitboxes in the timeline <sub>21 Dec</sub>
-- [brawltome#677](https://github.com/NickTacke/brawltome/pull/677) refactor(player): move the refresh request flow in <sub>21 Dec</sub>
+- [brawltome#858](https://github.com/NickTacke/brawltome/pull/858) feat(contracts): accept how a level's platforms move <sub>22 Dec</sub>
+- [brawltome#856](https://github.com/NickTacke/brawltome/pull/856) feat(site): list every opening in the player review <sub>22 Dec</sub>
+- [brawltome#854](https://github.com/NickTacke/brawltome/pull/854) feat(site): give home the rows of the leaderboard <sub>22 Dec</sub>
+- [brawltome#855](https://github.com/NickTacke/brawltome/pull/855) feat(replay-viewer): match the controls to the site's dropdowns <sub>22 Dec</sub>
+- [brawltome#853](https://github.com/NickTacke/brawltome/pull/853) feat(site): show how every player on the leaderboard is doing <sub>22 Dec</sub>
 <!-- activity:end -->
