@@ -6,10 +6,10 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-5k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4999 npm downloads a month">
-  <img src="https://img.shields.io/badge/stars-33-e3b341?logo=github&logoColor=white" alt="33 stars">
-  <img src="https://img.shields.io/badge/commits-2.3k-2ea043?logo=git&logoColor=white" alt="2290 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-722-8957e5?logo=github&logoColor=white" alt="722 pull requests">
+  <img src="https://img.shields.io/badge/npm%20downloads-5k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4981 npm downloads a month">
+  <img src="https://img.shields.io/badge/stars-34-e3b341?logo=github&logoColor=white" alt="34 stars">
+  <img src="https://img.shields.io/badge/commits-2.3k-2ea043?logo=git&logoColor=white" alt="2347 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-782-8957e5?logo=github&logoColor=white" alt="782 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
-- [brawltome#858](https://github.com/NickTacke/brawltome/pull/858) feat(contracts): accept how a level's platforms move <sub>22 Dec</sub>
-- [brawltome#856](https://github.com/NickTacke/brawltome/pull/856) feat(site): list every opening in the player review <sub>22 Dec</sub>
-- [brawltome#854](https://github.com/NickTacke/brawltome/pull/854) feat(site): give home the rows of the leaderboard <sub>22 Dec</sub>
-- [brawltome#855](https://github.com/NickTacke/brawltome/pull/855) feat(replay-viewer): match the controls to the site's dropdowns <sub>22 Dec</sub>
-- [brawltome#853](https://github.com/NickTacke/brawltome/pull/853) feat(site): show how every player on the leaderboard is doing <sub>22 Dec</sub>
+- [brawltome#926](https://github.com/NickTacke/brawltome/pull/926) fix(site): open a player from the arrow of their day's move <sub>23 Dec</sub>
+- [brawltome#925](https://github.com/NickTacke/brawltome/pull/925) docs(replay-api): say which patches can be read <sub>23 Dec</sub>
+- [brawltome#924](https://github.com/NickTacke/brawltome/pull/924) feat(replay-api): let all public keys send 8,000 files a day <sub>23 Dec</sub>
+- [brawltome#923](https://github.com/NickTacke/brawltome/pull/923) fix(site): open a guild from anywhere in its rankings row <sub>23 Dec</sub>
+- [brawltome#922](https://github.com/NickTacke/brawltome/pull/922) feat(site): show the weekly rank of home's top guilds <sub>23 Dec</sub>
 <!-- activity:end -->
