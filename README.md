@@ -6,10 +6,10 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-5k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4981 npm downloads a month">
+  <img src="https://img.shields.io/badge/npm%20downloads-5k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4978 npm downloads a month">
   <img src="https://img.shields.io/badge/stars-34-e3b341?logo=github&logoColor=white" alt="34 stars">
-  <img src="https://img.shields.io/badge/commits-2.3k-2ea043?logo=git&logoColor=white" alt="2347 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-782-8957e5?logo=github&logoColor=white" alt="782 pull requests">
+  <img src="https://img.shields.io/badge/commits-2.6k-2ea043?logo=git&logoColor=white" alt="2629 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-837-8957e5?logo=github&logoColor=white" alt="837 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
-- [brawltome#926](https://github.com/NickTacke/brawltome/pull/926) fix(site): open a player from the arrow of their day's move <sub>23 Dec</sub>
-- [brawltome#925](https://github.com/NickTacke/brawltome/pull/925) docs(replay-api): say which patches can be read <sub>23 Dec</sub>
-- [brawltome#924](https://github.com/NickTacke/brawltome/pull/924) feat(replay-api): let all public keys send 8,000 files a day <sub>23 Dec</sub>
-- [brawltome#923](https://github.com/NickTacke/brawltome/pull/923) fix(site): open a guild from anywhere in its rankings row <sub>23 Dec</sub>
-- [brawltome#922](https://github.com/NickTacke/brawltome/pull/922) feat(site): show the weekly rank of home's top guilds <sub>23 Dec</sub>
+- [brawltome#994](https://github.com/NickTacke/brawltome/pull/994) docs(api): show pets and screen shakes in the example match <sub>24 Dec</sub>
+- [brawltome#989](https://github.com/NickTacke/brawltome/pull/989) feat(site): give every season its record in the player history <sub>24 Dec</sub>
+- [brawltome#990](https://github.com/NickTacke/brawltome/pull/990) refactor(replays): move the client tables into the replays schema <sub>24 Dec</sub>
+- [brawltome#946](https://github.com/NickTacke/brawltome/pull/946) feat(replay-viewer): move a map's background as the game does <sub>24 Dec</sub>
+- [brawltome#947](https://github.com/NickTacke/brawltome/pull/947) feat(replay-viewer): show the sidekicks that carry players back in <sub>24 Dec</sub>
 <!-- activity:end -->
