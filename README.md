@@ -6,10 +6,10 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-5k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4978 npm downloads a month">
+  <img src="https://img.shields.io/badge/npm%20downloads-4.8k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4800 npm downloads a month">
   <img src="https://img.shields.io/badge/stars-34-e3b341?logo=github&logoColor=white" alt="34 stars">
-  <img src="https://img.shields.io/badge/commits-2.6k-2ea043?logo=git&logoColor=white" alt="2629 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-837-8957e5?logo=github&logoColor=white" alt="837 pull requests">
+  <img src="https://img.shields.io/badge/commits-2.7k-2ea043?logo=git&logoColor=white" alt="2713 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-932-8957e5?logo=github&logoColor=white" alt="932 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
-- [brawltome#994](https://github.com/NickTacke/brawltome/pull/994) docs(api): show pets and screen shakes in the example match <sub>24 Dec</sub>
-- [brawltome#989](https://github.com/NickTacke/brawltome/pull/989) feat(site): give every season its record in the player history <sub>24 Dec</sub>
-- [brawltome#990](https://github.com/NickTacke/brawltome/pull/990) refactor(replays): move the client tables into the replays schema <sub>24 Dec</sub>
-- [brawltome#946](https://github.com/NickTacke/brawltome/pull/946) feat(replay-viewer): move a map's background as the game does <sub>24 Dec</sub>
-- [brawltome#947](https://github.com/NickTacke/brawltome/pull/947) feat(replay-viewer): show the sidekicks that carry players back in <sub>24 Dec</sub>
+- [brawltome#1082](https://github.com/NickTacke/brawltome/pull/1082) docs: bring the overview and roadmap up to date <sub>25 Dec</sub>
+- [brawltome#1081](https://github.com/NickTacke/brawltome/pull/1081) refactor: remove small leftovers in four packages <sub>25 Dec</sub>
+- [brawltome#1080](https://github.com/NickTacke/brawltome/pull/1080) refactor(replay-art): drop exports nobody imports <sub>25 Dec</sub>
+- [brawltome#1079](https://github.com/NickTacke/brawltome/pull/1079) refactor(replay-viewer): remove code that never runs <sub>25 Dec</sub>
+- [brawltome#1078](https://github.com/NickTacke/brawltome/pull/1078) refactor(architecture): keep testing exports test-only by rule <sub>25 Dec</sub>
 <!-- activity:end -->
