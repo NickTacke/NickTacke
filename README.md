@@ -6,10 +6,10 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-4.8k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4800 npm downloads a month">
+  <img src="https://img.shields.io/badge/npm%20downloads-4.7k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4667 npm downloads a month">
   <img src="https://img.shields.io/badge/stars-34-e3b341?logo=github&logoColor=white" alt="34 stars">
-  <img src="https://img.shields.io/badge/commits-2.7k-2ea043?logo=git&logoColor=white" alt="2713 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-932-8957e5?logo=github&logoColor=white" alt="932 pull requests">
+  <img src="https://img.shields.io/badge/commits-2.8k-2ea043?logo=git&logoColor=white" alt="2801 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-953-8957e5?logo=github&logoColor=white" alt="953 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
-- [brawltome#1082](https://github.com/NickTacke/brawltome/pull/1082) docs: bring the overview and roadmap up to date <sub>25 Dec</sub>
-- [brawltome#1081](https://github.com/NickTacke/brawltome/pull/1081) refactor: remove small leftovers in four packages <sub>25 Dec</sub>
-- [brawltome#1080](https://github.com/NickTacke/brawltome/pull/1080) refactor(replay-art): drop exports nobody imports <sub>25 Dec</sub>
-- [brawltome#1079](https://github.com/NickTacke/brawltome/pull/1079) refactor(replay-viewer): remove code that never runs <sub>25 Dec</sub>
-- [brawltome#1078](https://github.com/NickTacke/brawltome/pull/1078) refactor(architecture): keep testing exports test-only by rule <sub>25 Dec</sub>
+- [brawltome#1121](https://github.com/NickTacke/brawltome/pull/1121) feat(statistics): read legends an hour after somebody played <sub>26 Dec</sub>
+- [brawltome#1119](https://github.com/NickTacke/brawltome/pull/1119) feat(site): show a guild's place by average elo <sub>26 Dec</sub>
+- [brawltome#1120](https://github.com/NickTacke/brawltome/pull/1120) fix(api): let go of refreshes nobody finished admitting <sub>26 Dec</sub>
+- [brawltome#1118](https://github.com/NickTacke/brawltome/pull/1118) build(packages): publish game-core and game-player to npm <sub>26 Dec</sub>
+- [brawltome#1104](https://github.com/NickTacke/brawltome/pull/1104) feat(site): show one combo at a time, picked from a list <sub>26 Dec</sub>
 <!-- activity:end -->
