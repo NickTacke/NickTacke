@@ -6,10 +6,10 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-4.7k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4667 npm downloads a month">
+  <img src="https://img.shields.io/badge/npm%20downloads-4.7k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4677 npm downloads a month">
   <img src="https://img.shields.io/badge/stars-34-e3b341?logo=github&logoColor=white" alt="34 stars">
-  <img src="https://img.shields.io/badge/commits-2.8k-2ea043?logo=git&logoColor=white" alt="2801 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-953-8957e5?logo=github&logoColor=white" alt="953 pull requests">
+  <img src="https://img.shields.io/badge/commits-2.8k-2ea043?logo=git&logoColor=white" alt="2821 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-973-8957e5?logo=github&logoColor=white" alt="973 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
-- [brawltome#1121](https://github.com/NickTacke/brawltome/pull/1121) feat(statistics): read legends an hour after somebody played <sub>26 Dec</sub>
-- [brawltome#1119](https://github.com/NickTacke/brawltome/pull/1119) feat(site): show a guild's place by average elo <sub>26 Dec</sub>
-- [brawltome#1120](https://github.com/NickTacke/brawltome/pull/1120) fix(api): let go of refreshes nobody finished admitting <sub>26 Dec</sub>
-- [brawltome#1118](https://github.com/NickTacke/brawltome/pull/1118) build(packages): publish game-core and game-player to npm <sub>26 Dec</sub>
-- [brawltome#1104](https://github.com/NickTacke/brawltome/pull/1104) feat(site): show one combo at a time, picked from a list <sub>26 Dec</sub>
+- [brawltome#1146](https://github.com/NickTacke/brawltome/pull/1146) feat(replays): draw custom rooms sent to the api <sub>26 Dec</sub>
+- [brawltome#1145](https://github.com/NickTacke/brawltome/pull/1145) feat(replays): hide custom rooms nobody uploaded <sub>26 Dec</sub>
+- [brawltome#1144](https://github.com/NickTacke/brawltome/pull/1144) build(api-client): release 0.15.1 <sub>26 Dec</sub>
+- [brawltome#1142](https://github.com/NickTacke/brawltome/pull/1142) fix(site): light one opening at a time in the list <sub>26 Dec</sub>
+- [brawltome#1141](https://github.com/NickTacke/brawltome/pull/1141) feat(replays): choose which matches a new build reads again <sub>26 Dec</sub>
 <!-- activity:end -->
