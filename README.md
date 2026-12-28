@@ -6,10 +6,10 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-4.7k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4677 npm downloads a month">
+  <img src="https://img.shields.io/badge/npm%20downloads-4.7k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4689 npm downloads a month">
   <img src="https://img.shields.io/badge/stars-34-e3b341?logo=github&logoColor=white" alt="34 stars">
-  <img src="https://img.shields.io/badge/commits-2.8k-2ea043?logo=git&logoColor=white" alt="2821 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-973-8957e5?logo=github&logoColor=white" alt="973 pull requests">
+  <img src="https://img.shields.io/badge/commits-2.8k-2ea043?logo=git&logoColor=white" alt="2838 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-989-8957e5?logo=github&logoColor=white" alt="989 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
-- [brawltome#1146](https://github.com/NickTacke/brawltome/pull/1146) feat(replays): draw custom rooms sent to the api <sub>26 Dec</sub>
-- [brawltome#1145](https://github.com/NickTacke/brawltome/pull/1145) feat(replays): hide custom rooms nobody uploaded <sub>26 Dec</sub>
-- [brawltome#1144](https://github.com/NickTacke/brawltome/pull/1144) build(api-client): release 0.15.1 <sub>26 Dec</sub>
-- [brawltome#1142](https://github.com/NickTacke/brawltome/pull/1142) fix(site): light one opening at a time in the list <sub>26 Dec</sub>
-- [brawltome#1141](https://github.com/NickTacke/brawltome/pull/1141) feat(replays): choose which matches a new build reads again <sub>26 Dec</sub>
+- [brawltome#1167](https://github.com/NickTacke/brawltome/pull/1167) fix(site): play the KO whose face a finger taps on the timeline <sub>27 Dec</sub>
+- [brawltome#1165](https://github.com/NickTacke/brawltome/pull/1165) feat(replays): queue the matches behind the worker's build <sub>27 Dec</sub>
+- [brawltome#1163](https://github.com/NickTacke/brawltome/pull/1163) feat(replays): read uploaded and newest matches again first <sub>27 Dec</sub>
+- [brawltome#1166](https://github.com/NickTacke/brawltome/pull/1166) fix(site): keep a dodge's caption in its card beside a long name <sub>27 Dec</sub>
+- [brawltome#1162](https://github.com/NickTacke/brawltome/pull/1162) feat(site): take the wip badge off matches <sub>27 Dec</sub>
 <!-- activity:end -->
