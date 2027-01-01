@@ -6,10 +6,10 @@ I also like taking undocumented things apart, like game replay formats, bytecode
 
 <!-- stats:start -->
 <p>
-  <img src="https://img.shields.io/badge/npm%20downloads-4.6k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4607 npm downloads a month">
-  <img src="https://img.shields.io/badge/stars-34-e3b341?logo=github&logoColor=white" alt="34 stars">
-  <img src="https://img.shields.io/badge/commits-2.9k-2ea043?logo=git&logoColor=white" alt="2861 commits">
-  <img src="https://img.shields.io/badge/pull%20requests-1k-8957e5?logo=github&logoColor=white" alt="1013 pull requests">
+  <img src="https://img.shields.io/badge/npm%20downloads-4.6k%2Fmonth-CB3837?logo=npm&logoColor=white" alt="4617 npm downloads a month">
+  <img src="https://img.shields.io/badge/stars-35-e3b341?logo=github&logoColor=white" alt="35 stars">
+  <img src="https://img.shields.io/badge/commits-2.9k-2ea043?logo=git&logoColor=white" alt="2864 commits">
+  <img src="https://img.shields.io/badge/pull%20requests-1k-8957e5?logo=github&logoColor=white" alt="1015 pull requests">
 </p>
 <!-- stats:end -->
 
@@ -61,9 +61,9 @@ Search any player or clan to see their ranked history, or watch who's queueing r
 ## 🕒 Recent activity
 
 <!-- activity:start -->
-- [brawltome#1197](https://github.com/NickTacke/brawltome/pull/1197) build(desktop): set the version to 0.3.0 <sub>30 Dec</sub>
-- [brawltome#1195](https://github.com/NickTacke/brawltome/pull/1195) docs(site): say what the Windows app keeps once it has an account <sub>30 Dec</sub>
-- [brawltome#1194](https://github.com/NickTacke/brawltome/pull/1194) feat(desktop): ask for a BrawlTome account before the overlay shows <sub>30 Dec</sub>
-- [brawltome#1193](https://github.com/NickTacke/brawltome/pull/1193) feat(desktop): upload the player's matches between matches <sub>30 Dec</sub>
-- [brawltome#1191](https://github.com/NickTacke/brawltome/pull/1191) feat(desktop): sign in to a BrawlTome account from the app <sub>30 Dec</sub>
+- [brawltome#1199](https://github.com/NickTacke/brawltome/pull/1199) feat(site): open the guild rankings on last week <sub>31 Dec</sub>
+- [brawltome#1192](https://github.com/NickTacke/brawltome/pull/1192) fix(clan): show last week's points while they are counted <sub>31 Dec</sub>
+- [brawltome#1120](https://github.com/NickTacke/brawltome/pull/1120) fix(api): let go of refreshes nobody finished admitting <sub>26 Dec</sub>
+- [brawltome#1026](https://github.com/NickTacke/brawltome/pull/1026) refactor(clan): drop the internal guild reads <sub>24 Dec</sub>
+- [brawltome#1025](https://github.com/NickTacke/brawltome/pull/1025) refactor(site): read guilds from the public api <sub>24 Dec</sub>
 <!-- activity:end -->
